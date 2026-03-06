@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NHL</string>
+    <string name="title_activity_main">NHL</string>
+    <string name="package_name">com.nhl.app</string>
+    <string name="custom_url_scheme">com.nhl.app</string>
+</resources>
